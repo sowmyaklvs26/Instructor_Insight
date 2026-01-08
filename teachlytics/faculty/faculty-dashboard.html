@@ -1,0 +1,66 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Faculty Dashboard | Instructor Insight</title>
+
+  <link rel="stylesheet" href="faculty.css" />
+
+  <!-- Firebase -->
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+
+  <script src="firebase.js"></script>
+  <script src="data.js"></script>
+</head>
+<body>
+
+  <header>
+    <h1>Instructor Insight</h1>
+    <p>AI Faculty Feedback Analyzer</p>
+  </header>
+
+  <div class="dashboard-card">
+
+    <select id="branchSelect">
+      <option value="">Select Branch</option>
+    </select>
+
+    <select id="semesterSelect" disabled>
+      <option value="">Select Semester</option>
+    </select>
+
+    <select id="sectionSelect" disabled>
+      <option value="">Select Section</option>
+    </select>
+
+    <select id="subjectSelect" disabled>
+      <option value="">Select Subject</option>
+    </select>
+
+    <button id="analyzeBtn" disabled>Analyze Feedback</button>
+
+    <div id="resultBox" class="hidden">
+      <h3>AI Analysis Result</h3>
+      <p><strong>Accuracy:</strong> <span id="accuracy"></span>%</p>
+
+      <h4>Strengths</h4>
+      <p id="strengths"></p>
+
+      <h4>Weaknesses</h4>
+      <p id="weaknesses"></p>
+
+      <h4>Suggestions</h4>
+      <p id="suggestions"></p>
+
+      <button id="logoutBtn">Logout</button>
+    </div>
+
+  </div>
+
+  <script src="data.js"></script>
+    <script src="faculty.js"></script>
+</body>
+</html>

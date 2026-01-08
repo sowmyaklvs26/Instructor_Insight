@@ -1,0 +1,88 @@
+/* General body style */
+body {
+    background-color: #eef2f7;
+    font-family: 'Poppins', sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+/* Form container */
+.form-container {
+    max-width: 650px;
+    margin: 50px auto;
+    padding: 30px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+/* Heading */
+h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 30px;
+}
+
+/* Each question card */
+.question-card {
+    background-color: #f7f8fa;
+    padding: 18px 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+}
+
+/* Labels */
+.question-card label {
+    font-weight: 500;
+    margin-bottom: 8px;
+    display: block;
+    color: #333;
+}
+
+/* Select dropdown */
+.question-card select {
+    width: 100%;
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 15px;
+}
+
+/* Optional description textarea */
+#feedbackDescription {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    resize: vertical;
+    font-size: 15px;
+    font-family: 'Poppins', sans-serif;
+    transition: border-color 0.3s ease;
+}
+
+#feedbackDescription:focus {
+    border-color: #4f8cff;
+    outline: none;
+    box-shadow: 0 0 5px rgba(79,140,255,0.3);
+}
+
+/* Submit button */
+#feedbackForm button[type="submit"] {
+    background-color: #4f8cff;
+    color: white;
+    padding: 12px 25px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 10px;
+    display: block;
+    width: 100%;
+}
+
+#feedbackForm button[type="submit"]:hover {
+    background-color: #3a6ed8;
+    transform: translateY(-2px);
+}

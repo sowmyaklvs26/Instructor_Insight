@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="student.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <h1 class="page-title">Student Feedback Portal</h1>
+
+    <!-- STEP 1 -->
+    <div class="step" id="step-branch">
+        <h2>Select Branch</h2>
+        <select id="branchSelect">
+            <option value="">Select Branch</option>
+        </select>
+    </div>
+
+    <!-- STEP 2 -->
+    <div class="step hidden" id="step-semester">
+        <h2>Select Semester</h2>
+        <select id="semesterSelect">
+            <option value="">Select Semester</option>
+        </select>
+    </div>
+
+    <!-- STEP 3 -->
+    <div class="step hidden" id="step-section">
+        <h2>Select Section</h2>
+        <select id="sectionSelect">
+            <option value="">Select Section</option>
+        </select>
+    </div>
+
+    <!-- STEP 4 -->
+    <div class="step hidden" id="step-subject">
+        <h2>Select Subject</h2>
+        <div id="subjectList" class="card-grid"></div>
+    </div>
+
+    <!-- STEP 5 -->
+    <div class="step hidden" id="step-feedback">
+        <h2>Give Feedback</h2>
+        <div id="feedbackForm"></div>
+        <button class="btn" onclick="submitFeedback()">Submit Feedback</button>
+    </div>
+
+    <!-- COMPLETION -->
+    <div class="step hidden" id="step-complete">
+        <h2>✅ Semester Feedback Completed</h2>
+        <p>Thank you for submitting feedback for all subjects.</p>
+        <button class="btn" onclick="goToLogin()">Logout</button>
+    </div>
+
+</div>
+
+<script src="data.js"></script>
+<script src="student.js"></script>
+</body>
+</html>

@@ -1,0 +1,134 @@
+/* ===== Student Dashboard Styles ===== */
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #f0f4ff, #e0e7ff);
+    min-height: 100vh;
+    color: #333;
+}
+
+header {
+    text-align: center;
+    padding: 30px 20px;
+    font-size: 28px;
+    font-weight: 600;
+    color: #2c3e50;
+}
+
+.dashboard {
+    max-width: 700px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+    transition: all 0.3s ease-in-out;
+}
+
+.page-title {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 24px;
+    font-weight: 600;
+}
+
+.step {
+    margin-bottom: 25px;
+}
+
+select, button {
+    width: 100%;
+    padding: 14px;
+    margin: 12px 0;
+    border-radius: 12px;
+    font-size: 16px;
+    transition: all 0.2s ease-in-out;
+}
+
+select {
+    border: 2px solid #ccc;
+    background: #fafafa;
+    color: #333;
+}
+
+select:focus {
+    border-color: #3498db;
+    outline: none;
+    box-shadow: 0 0 5px rgba(52, 152, 219, 0.3);
+}
+
+button {
+    border: none;
+    background: #3498db;
+    color: white;
+    cursor: pointer;
+}
+
+button:hover:not(:disabled) {
+    background: #1d6fa5;
+}
+
+button:disabled {
+    background: #aaa;
+    cursor: not-allowed;
+}
+
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    padding: 20px;
+    border-radius: 12px;
+    background: #f8f9fa;
+    cursor: pointer;
+    text-align: center;
+    transition: all 0.3s ease-in-out;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.card.selected {
+    background: #e3f2fd;
+    border: 2px solid #3498db;
+    box-shadow: 0 8px 20px rgba(52, 152, 219, 0.2);
+}
+
+.card:hover {
+    background: #f0f8ff;
+}
+
+#resultBox {
+    margin-top: 25px;
+    text-align: left;
+    background: #f8f9fa;
+    padding: 20px;
+    border-radius: 12px;
+    border-left: 5px solid #3498db;
+}
+
+#logoutBtn {
+    margin-top: 20px;
+    background: #ff4d4d;
+}
+
+#logoutBtn:hover {
+    background: #e03e3e;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .dashboard {
+        margin: 20px;
+        padding: 30px;
+    }
+
+    header {
+        font-size: 24px;
+        padding: 20px;
+    }
+}

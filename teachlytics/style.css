@@ -1,0 +1,136 @@
+/* ===== Reset ===== */
+body, html {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Poppins', sans-serif;
+}
+
+/* ===== Body background with brighter image ===== */
+body {
+    background-image: linear-gradient(
+        rgba(255, 255, 255, 0.2),  /* lighter overlay for brightness */
+        rgba(255, 255, 255, 0.2)
+    ), url('b.jpeg'); /* replace with your bright image */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* ===== Page title styling ===== */
+.page-title {
+    position: absolute;
+    top: 30px;
+    width: 100%;
+    text-align: center;
+    z-index: 3;
+}
+
+.page-title h1 {
+    font-size: 42px;
+    font-weight: 700;
+    margin: 0;
+    color: #2c2c2c;
+    letter-spacing: 1px;
+}
+
+.page-title p {
+    font-size: 16px;
+    margin-top: 8px;
+    color: #555;
+    font-weight: 500;
+}
+
+/* ===== Full page container ===== */
+.container {
+    display: flex;
+    height: 100vh;
+    position: relative;
+    z-index: 1;
+}
+
+/* ===== Faculty / Student halves ===== */
+.login-section {
+    width: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+/* ===== Login card ===== */
+.login-box {
+    background: rgba(255,255,255,0.95); /* light card to pop above background */
+    padding: 50px 35px;
+    border-radius: 50px;
+    text-align: center;
+    box-shadow: 0 12px 40px rgba(0,0,0,0.25);
+    max-width: 350px;
+    width: 90%;
+    position: relative;
+    z-index: 2;
+    border: 3px solid black; /* solid black border added */
+}
+
+/* ===== Role image on top ===== */
+.role-img {
+    width: 80px;
+    margin-bottom: 20px;
+}
+
+/* ===== Heading ===== */
+.login-box h2 {
+    font-size: 28px;
+    color: #333;
+    margin-bottom: 5px;
+}
+
+/* ===== Subtitle ===== */
+.subtitle {
+    font-size: 15px;
+    margin-bottom: 30px;
+    color: #555;
+}
+
+/* ===== Google button ===== */
+.google-btn {
+    width: 100%;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 40px;
+    height: 50px;
+    border: 2px solid black;
+    background-color: white;
+    color: #db4437;
+    cursor: pointer;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.google-btn:hover {
+    background-color: #e8dedd;
+    color: black;
+    transform: translateY(-3px);
+}
+
+/* ===== Google logo inside button ===== */
+.google-icon {
+    width: 30px;
+    margin-right: 15px;
+}
+
+/* ===== Responsive ===== */
+@media screen and (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+    .login-section {
+        width: 100%;
+        height: 50%;
+        margin-bottom: 20px;
+    }
+}

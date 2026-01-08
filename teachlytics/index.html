@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Feedback Analyser - Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="page-title">
+    <h1>Instructor Insight</h1>
+    <p>an AI Faculty Feedback Analyser</p>
+</header>
+
+<div class="container">
+
+    <!-- Faculty Login -->
+    <div class="login-section faculty">
+        <div class="login-box">
+            <img src="faculty.jpg" alt="Faculty" class="role-img">
+            <h2>Faculty Login</h2>
+            <p class="subtitle">Sign in using your college Google account</p>
+
+            <button class="google-btn" onclick="facultyLogin()">
+                <img src="google-logo.png" alt="Google" class="google-icon">
+                Sign in with Google
+            </button>
+        </div>
+    </div>
+
+    <!-- Student Login -->
+    <div class="login-section student">
+        <div class="login-box">
+            <img src="student.png" alt="Student" class="role-img">
+            <h2>Student Login</h2>
+            <p class="subtitle">Sign in using your college Google account</p>
+
+            <button class="google-btn" onclick="studentLogin()">
+                <img src="google-logo.png" alt="Google" class="google-icon">
+                Sign in with Google
+            </button>
+        </div>
+    </div>
+
+</div>
+
+<script type="module" src="firebase.js"></script>
+<script type="module" src="auth.js"></script>
+
+</body>
+</html>
